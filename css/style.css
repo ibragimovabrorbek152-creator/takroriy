@@ -1,0 +1,86 @@
+/* Montenegrin Gothic One */
+@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&display=swap');
+/* Lobster Two */
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.form {
+    width: 500px;
+    height: 600px;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb0h5pOSi47xz_XBtjsPxCPf5THKaFlGH5HrdDtl2yiw&s=10");
+    background-repeat: no-repeat;
+    text-align: center;
+    background-size: cover;
+    padding: 50px 40px;
+    border-radius: 20px;
+}
+
+.form__title {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #e79a0cc6;
+    font-family: "Montenegrin Gothic One", serif;
+}
+
+.form__subtitle {
+    color: #e8c011f1;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-family: "Lobster Two", sans-serif;
+}
+
+.form__label {
+    display: block;
+    color: orange;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.form__input {
+    width: 400px;
+    height: 25px;
+    background-color: #524b4bd2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border-radius: 30px;
+}
+
+.icon {
+    color: #32303095;
+}
+
+.form__input--input {
+    border: none;
+    background-color: transparent;
+}
+
+.form__remember {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.form__btn {
+    padding: 8px 125px;
+    margin: 7px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: #585454c3;
+}
+
+.form__btn--btn {
+    padding: 6px 20px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+}

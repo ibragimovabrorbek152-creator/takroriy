@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <form class="form">
+        <h3 class="form__title">Welcome back</h3>
+        <p class="form__subtitle">Sign in to your account to comtinue</p>
+        <label class="form__label" for="email">Email</label>
+
+        <div class="form__input">
+            <i class="fa-solid fa-envelope icon"></i>
+            <input class="form__input--input" type="text" placeholder="you@example.com" />
+        </div>
+        <label class="form__label" for="password">Password</label>
+
+        <div class="form__input">
+            <i class="fa-solid fa-lock icon"></i>
+            <input class="form__input--input" type="password" placeholder="********" />
+        </div>
+        <div class="form__remember">
+            <div>
+                <input type="checkbox" />
+                <label for="remember">Remember me</label>
+            </div>
+            <a href="/">Forgot password?</a>
+        </div>
+        <br />
+        <button class="form__btn">Sign in</button>
+        <hr />
+        <button class="form__btn--btn">
+            <i class="fa-brands fa-google"></i>
+            Google
+        </button>
+        <button class="form__btn--btn">
+            <i class="fa-brands fa-github"></i>
+            Github
+        </button>
+        <p class="form__subtitle--subtitle">No account? <a href="/">Create one free</a></p>
+    </form>
+</body>
+
+</html>
